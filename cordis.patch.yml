@@ -1,0 +1,3 @@
+- insert:
+    - id: temp-dirs
+      name: dsh-temp-dirs

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "临时文件夹",
+    "description": "给智能体提供 temp_dir 工具，让脚本、中间文件和 worktree 默认写入受管的临时文件夹；支持多个盘的存放位置，并按最近最少使用自动或手动清理。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Temp folders",
+    "description": "Gives agents a temp_dir tool so scripts, intermediate files, and worktrees go into managed scratch folders by default, with locations on several drives and least-recently-used cleanup, automatic or manual.",
+    "detail": "docs/DETAIL.md"
+  }
+}
